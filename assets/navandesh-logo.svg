@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" role="img" aria-label="Navandesh logo">
+<defs><linearGradient id="nGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+<g transform="translate(20,18) scale(1.15)"><polygon points="14,106 14,14 34,14 86,84 86,14 106,14 106,106 86,106 34,36 34,106" fill="url(#nGrad)"/><circle cx="106" cy="10" r="6" fill="#22D3EE"/><circle cx="106" cy="10" r="2.5" fill="#F8FAFC"/></g>
+<text x="190" y="98" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="54" font-weight="800" letter-spacing="6" fill="#F8FAFC">NAVANDESH</text>
+<text x="192" y="132" font-family="Inter, system-ui, sans-serif" font-size="16" letter-spacing="5" fill="#94A3B8">Navandesh  •  THINK NEW</text>
+<line x1="192" y1="152" x2="560" y2="152" stroke="#3B82F6" stroke-width="2"/>
+<text x="192" y="176" font-family="Inter, system-ui, sans-serif" font-size="13" letter-spacing="2" fill="#94A3B8">WE ENGINEER SOLUTIONS FOR A BETTER TOMORROW</text>
+</svg>

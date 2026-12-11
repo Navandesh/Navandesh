@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Navandesh banner - We engineer solutions for a better tomorrow">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#111C33"/></linearGradient>
+    <linearGradient id="nGrad2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.22" r="0.6"><stop offset="0" stop-color="#3B82F6" stop-opacity="0.45"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="420" fill="url(#bgGrad)"/>
+  <rect width="1280" height="420" fill="url(#glow)"/>
+  <g stroke="#26364F" stroke-width="1" opacity="0.35">
+    <line x1="0" y1="80" x2="1280" y2="80"/><line x1="0" y1="170" x2="1280" y2="170"/><line x1="0" y1="260" x2="1280" y2="260"/><line x1="0" y1="350" x2="1280" y2="350"/>
+    <line x1="180" y1="0" x2="180" y2="420"/><line x1="420" y1="0" x2="420" y2="420"/><line x1="860" y1="0" x2="860" y2="420"/><line x1="1100" y1="0" x2="1100" y2="420"/>
+  </g>
+  <g stroke="#3B82F6" stroke-width="1.5" fill="none" opacity="0.75">
+    <polyline points="860,120 980,90 1080,150 1150,110"/>
+    <polyline points="860,300 950,260 1080,300 1150,260"/>
+    <polyline points="980,90 950,260"/>
+  </g>
+  <g fill="#22D3EE"><circle cx="860" cy="120" r="5"/><circle cx="980" cy="90" r="4"/><circle cx="1080" cy="150" r="5"/><circle cx="1150" cy="110" r="4"/><circle cx="860" cy="300" r="4"/><circle cx="950" cy="260" r="5"/><circle cx="1080" cy="300" r="4"/><circle cx="1150" cy="260" r="5"/></g>
+  <g fill="#F8FAFC"><circle cx="980" cy="90" r="1.6"/><circle cx="1080" cy="150" r="1.6"/><circle cx="950" cy="260" r="1.6"/></g>
+  <g transform="translate(88,108) scale(1.55)"><polygon points="14,106 14,14 34,14 86,84 86,14 106,14 106,106 86,106 34,36 34,106" fill="url(#nGrad2)"/><circle cx="106" cy="10" r="6" fill="#22D3EE"/><circle cx="106" cy="10" r="2.5" fill="#F8FAFC"/></g>
+  <text x="330" y="178" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="78" font-weight="800" letter-spacing="8" fill="#F8FAFC">NAVANDESH</text>
+  <text x="332" y="218" font-family="Inter, system-ui, sans-serif" font-size="22" letter-spacing="6" fill="#94A3B8">Navandesh  •  THINK NEW</text>
+  <line x1="332" y1="244" x2="680" y2="244" stroke="#3B82F6" stroke-width="2"/>
+  <text x="332" y="278" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="600" fill="#F8FAFC">We engineer solutions for a better tomorrow.</text>
+  <text x="332" y="308" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#94A3B8">Better thinking. Thoughtful engineering. Meaningful progress.</text>
+  <text x="88" y="392" font-family="JetBrains Mono, monospace" font-size="12" letter-spacing="3" fill="#94A3B8">ENGINEERING  •  INNOVATION  •  IMPACT</text>
+  <text x="1080" y="392" font-family="JetBrains Mono, monospace" font-size="12" letter-spacing="2" fill="#94A3B8">GITHUB.COM/NAVANDESH</text>
+</svg>
